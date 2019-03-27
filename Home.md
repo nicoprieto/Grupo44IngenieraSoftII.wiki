@@ -3,9 +3,9 @@
 
 ## Integrantes
 
-* [Benitez Irina](iru.lp91@gmail.com)
-* [Prieto Nicolas](malak32@gmail.com)
-* [Ruiz Martin](arcollector@gmail.com)
+* [Benitez Irina](mailto:iru.lp91@gmail.com)
+* [Prieto Nicolas](mailto:malak32@gmail.com)
+* [Ruiz Martin](mailto:arcollector@gmail.com)
 
 
 ## [Entrega #1](https://github.com/nicoprieto/Grupo44IngenieraSoftII/wiki/Entrega-1)
