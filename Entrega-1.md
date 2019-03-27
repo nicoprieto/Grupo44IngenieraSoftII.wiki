@@ -11,4 +11,4 @@
 
 ## Epics
 
-https://www.pivotaltracker.com/n/projects/2319710
+Las épicas se encuentran en el sitio [PivotalTracker](https://www.pivotaltracker.com/n/projects/2319710)
