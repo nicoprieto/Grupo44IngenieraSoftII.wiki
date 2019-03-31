@@ -3,12 +3,13 @@
 
 ## Entrevistas
 
-1. [Entrevista con la dueña de Home Switch Home](https://drive.google.com/open?id=1FroK7kMSEr9_jXg_eulfhXgvTX9JcnDl)
+1. [Entrevista con la dueña de Home Switch Home](https://github.com/nicoprieto/Grupo44IngenieraSoftII/blob/master/Entrevistas%20con%20Due%C3%B1a.doc)
 
 
-## [SRS](https://github.com/nicoprieto/Grupo44IngenieraSoftII/blob/master/SRS.docx)
+## SRS
+2. [SRS](https://github.com/nicoprieto/Grupo44IngenieraSoftII/blob/master/SRS.docx)
 
 
 ## Epics
 
-Las épicas se encuentran creadas en la plataforma [PivotalTracker](https://www.pivotaltracker.com/n/projects/2319710)
+3. Las épicas se encuentran creadas en la plataforma [PivotalTracker](https://www.pivotaltracker.com/n/projects/2319710)
