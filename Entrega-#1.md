@@ -7,7 +7,7 @@
 
 
 ## SRS
-2. [SRS](https://github.com/nicoprieto/Grupo44IngenieraSoftII/blob/master/SRS.docx)
+2. [SRS](https://github.com/nicoprieto/Grupo44IngenieraSoftII/blob/master/SRS.doc)
 
 
 ## Epics
