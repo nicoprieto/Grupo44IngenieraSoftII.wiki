@@ -3,11 +3,11 @@
 
 ## Entrevistas
 
-1. [Entrevista con la dueña de Home Switch Home](https://github.com/nicoprieto/Grupo44IngenieraSoftII/blob/master/Entrevistas%20con%20Due%C3%B1a.doc)
+1. [Entrevista con la dueña de Home Switch Home](https://github.com/nicoprieto/Grupo44IngenieraSoftII/blob/master/Entrevistas%20con%20Due%C3%B1a.docx)
 
 
 ## SRS
-2. [SRS](https://github.com/nicoprieto/Grupo44IngenieraSoftII/blob/master/SRS.doc)
+2. [SRS](https://github.com/nicoprieto/Grupo44IngenieraSoftII/blob/master/SRS.docx)
 
 
 ## Epics
