@@ -11,3 +11,4 @@
 ## [Entrega #1](https://github.com/nicoprieto/Grupo44IngenieraSoftII/wiki/Entrega-%231)
 
 
+## [Entrega #2](https://github.com/nicoprieto/Grupo44IngenieraSoftII/wiki/Entrega-%232)
