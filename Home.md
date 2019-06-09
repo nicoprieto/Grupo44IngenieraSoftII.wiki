@@ -13,4 +13,4 @@
 
 ## [Entrega #2](https://github.com/nicoprieto/Grupo44IngenieraSoftII/wiki/Entrega-%232)
 
-##[Dte vida de una semana]
+## [Entrega DTE](https://github.com/nicoprieto/Grupo44IngenieraSoftII/wiki/Dte-Semana/_edit)
