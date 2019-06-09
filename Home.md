@@ -13,4 +13,4 @@
 
 ## [Entrega #2](https://github.com/nicoprieto/Grupo44IngenieraSoftII/wiki/Entrega-%232)
 
-## [Entrega DTE](https://github.com/nicoprieto/Grupo44IngenieraSoftII/wiki/Dte-Semana/_edit)
+## [Entrega DTE](https://github.com/nicoprieto/Grupo44IngenieraSoftII/wiki/Dte-Semana)
